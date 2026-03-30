@@ -7,22 +7,22 @@ const CATEGORY_DEFS = [
   {
     _id: 'cat-electronics',
     name: 'Electronics',
-    image: 'https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600&q=80'
+    image: 'https://via.placeholder.com/600x400?text=Electronics'
   },
   {
     _id: 'cat-fashion',
     name: 'Fashion',
-    image: 'https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&q=80'
+    image: 'https://via.placeholder.com/600x400?text=Fashion'
   },
   {
     _id: 'cat-home',
     name: 'Home & Living',
-    image: 'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80'
+    image: 'https://via.placeholder.com/600x400?text=Home+Living'
   },
   {
     _id: 'cat-sports',
     name: 'Sports',
-    image: 'https://images.unsplash.com/photo-1517649763962-0c62306601b7?w=600&q=80'
+    image: 'https://via.placeholder.com/600x400?text=Sports'
   }
 ];
 
@@ -38,7 +38,7 @@ const PRODUCT_DEFS = [
     price: 129.99,
     categoryId: E,
     description: 'Noise-cancelling over-ear headphones with 30-hour battery life.',
-    image: 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Headphones',
     rating: 4.5
   },
   {
@@ -47,7 +47,7 @@ const PRODUCT_DEFS = [
     price: 249.0,
     categoryId: E,
     description: 'Fitness tracking, heart rate monitor, and AMOLED display.',
-    image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Smart+Watch',
     rating: 4.8
   },
   {
@@ -56,7 +56,7 @@ const PRODUCT_DEFS = [
     price: 79.5,
     categoryId: E,
     description: 'Waterproof speaker with deep bass and 12h playtime.',
-    image: 'https://images.unsplash.com/photo-1608043152269-423db2d4f407?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Speaker',
     rating: 4.2
   },
   {
@@ -65,7 +65,7 @@ const PRODUCT_DEFS = [
     price: 89.99,
     categoryId: F,
     description: 'Comfortable fit denim jacket for all seasons.',
-    image: 'https://images.unsplash.com/photo-1576995853123-5a10305d93a0?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Denim+Jacket',
     rating: 4.6
   },
   {
@@ -74,7 +74,7 @@ const PRODUCT_DEFS = [
     price: 59.0,
     categoryId: F,
     description: 'Lightweight breathable cotton dress.',
-    image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Summer+Dress',
     rating: 4.4
   },
   {
@@ -83,7 +83,7 @@ const PRODUCT_DEFS = [
     price: 119.0,
     categoryId: F,
     description: 'Premium leather sneakers with cushioned sole.',
-    image: 'https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Sneakers',
     rating: 4.7
   },
   {
@@ -92,7 +92,7 @@ const PRODUCT_DEFS = [
     price: 45.99,
     categoryId: H,
     description: 'Minimalist ceramic lamp for bedside or desk.',
-    image: 'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Table+Lamp',
     rating: 4.3
   },
   {
@@ -101,7 +101,7 @@ const PRODUCT_DEFS = [
     price: 34.5,
     categoryId: H,
     description: 'Set of two soft velvet decorative pillows.',
-    image: 'https://images.unsplash.com/photo-1584100936595-c0654b55a2fc?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Pillows',
     rating: 4.1
   },
   {
@@ -110,7 +110,7 @@ const PRODUCT_DEFS = [
     price: 42.0,
     categoryId: S,
     description: 'Non-slip extra thick yoga mat with carrying strap.',
-    image: 'https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Yoga+Mat',
     rating: 4.9
   },
   {
@@ -119,7 +119,7 @@ const PRODUCT_DEFS = [
     price: 139.99,
     categoryId: S,
     description: 'Lightweight running shoes with responsive cushioning.',
-    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Running+Shoes',
     rating: 4.8
   },
   {
@@ -128,7 +128,7 @@ const PRODUCT_DEFS = [
     price: 28.0,
     categoryId: S,
     description: 'Insulated 32oz bottle keeps drinks cold 24 hours.',
-    image: 'https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Water+Bottle',
     rating: 4.5
   },
   {
@@ -137,7 +137,7 @@ const PRODUCT_DEFS = [
     price: 299.0,
     categoryId: E,
     description: 'Waterproof 4K camera with stabilization.',
-    image: 'https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&q=80',
+    image: 'https://via.placeholder.com/600x400?text=Action+Camera',
     rating: 4.6
   }
 ];

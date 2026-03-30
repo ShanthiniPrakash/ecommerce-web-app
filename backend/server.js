@@ -23,11 +23,11 @@ store.initStore();
 app.use(cors());
 app.use(express.json());
 
-// API Routes
-app.use('/api/products', productRoutes);
-app.use('/api/categories', categoryRoutes);
-app.use('/api/cart', cartRoutes);
-app.use('/api/orders', orderRoutes);
+// API Routes (must match frontend fetch() paths)
+app.use('/products', productRoutes);
+app.use('/categories', categoryRoutes);
+app.use('/cart', cartRoutes);
+app.use('/order', orderRoutes);
 
 // Serve frontend static files
 const frontendPath = path.join(__dirname, '..', 'frontend');

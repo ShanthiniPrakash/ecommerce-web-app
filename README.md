@@ -9,20 +9,16 @@ HTML5, Bootstrap 4, jQuery frontend with Node.js and Express. **No database requ
 - **Node.js** 14 or newer
 
 ## Quick start
+```bash
+npm start
+```
+Before `npm start`, run:
 
 ```bash
-cd backend
 npm install
-npm start
 ```
 
-Alternatively, from the repository root:
-
-```bash
-npm start
-```
-
-Open **http://localhost:5000** (or the port in `backend/.env`).
+Open **http://localhost:5000**.
 
 ## API endpoints
 

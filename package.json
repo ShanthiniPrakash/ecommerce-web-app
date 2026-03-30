@@ -1,0 +1,9 @@
+{
+  "name": "shopease-ecommerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopEase full-stack e-commerce (run from repo root)",
+  "scripts": {
+    "start": "node backend/server.js"
+  }
+}

@@ -1,0 +1,206 @@
+/**
+ * ShopEase — global styles (Bootstrap 4 + custom).
+ */
+:root {
+  --shopease-primary: #2563eb;
+  --shopease-dark: #1e293b;
+  --shopease-muted: #64748b;
+  --shopease-card-shadow: 0 0.35rem 1rem rgba(15, 23, 42, 0.08);
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--shopease-dark);
+  background-color: #f8fafc;
+  min-height: 100vh;
+}
+
+.navbar-brand {
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  color: var(--shopease-dark) !important;
+  padding: 0.5rem 0.85rem !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--shopease-primary) !important;
+}
+
+.icon-nav {
+  font-size: 1.15rem;
+  color: var(--shopease-dark);
+}
+
+.icon-nav:hover {
+  color: var(--shopease-primary);
+}
+
+.badge-cart {
+  font-size: 0.65rem;
+  vertical-align: top;
+  margin-left: -6px;
+}
+
+/* Sections */
+.section-title {
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--shopease-dark);
+}
+
+.page-hero {
+  background: linear-gradient(135deg, #eff6ff 0%, #f8fafc 100%);
+  border-radius: 0.5rem;
+  padding: 2rem 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shopease-card-shadow);
+}
+
+/* Cards */
+.card.shadow-card {
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: var(--shopease-card-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card.shadow-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.65rem 1.75rem rgba(15, 23, 42, 0.12);
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+
+.card-category .card-img-top {
+  height: 180px;
+}
+
+.product-card .card-img-top {
+  height: 220px;
+}
+
+.price-tag {
+  font-weight: 700;
+  color: var(--shopease-primary);
+  font-size: 1.1rem;
+}
+
+.stars-sm {
+  color: #fbbf24;
+  font-size: 0.9rem;
+}
+
+/* Carousel */
+.carousel-item img {
+  height: 420px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(15, 23, 42, 0.55);
+  border-radius: 0.5rem;
+  padding: 1rem 1.5rem;
+  bottom: 2rem;
+}
+
+/* Features */
+.feature-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: var(--shopease-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin: 0 auto 1rem;
+}
+
+/* Footer */
+footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  margin-top: 3rem;
+  padding-top: 2.5rem;
+  padding-bottom: 1.5rem;
+}
+
+footer a {
+  color: #94a3b8;
+}
+
+footer a:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer .social a {
+  font-size: 1.25rem;
+  margin-right: 0.75rem;
+}
+
+/* Tables */
+.table-products img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 0.35rem;
+}
+
+/* Checkout */
+.checkout-summary {
+  position: sticky;
+  top: 5.5rem;
+}
+
+/* Order success */
+.order-success-icon {
+  font-size: 5rem;
+  color: #22c55e;
+}
+
+/* Forms */
+.form-control:focus {
+  border-color: var(--shopease-primary);
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.2);
+}
+
+/* Cart qty */
+.btn-qty {
+  min-width: 2.25rem;
+}
+
+/* About testimonials */
+.testimonial-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e2e8f0;
+}
+
+/* Contact cards */
+.contact-card {
+  border: none;
+  box-shadow: var(--shopease-card-shadow);
+  border-radius: 0.5rem;
+}
+
+@media (max-width: 767px) {
+  .carousel-item img {
+    height: 260px;
+  }
+
+  .page-hero {
+    padding: 1.25rem;
+  }
+}

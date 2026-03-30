@@ -1,0 +1,21 @@
+{
+  "name": "shopease-backend",
+  "version": "1.0.0",
+  "description": "ShopEase e-commerce REST API (in-memory JavaScript store)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

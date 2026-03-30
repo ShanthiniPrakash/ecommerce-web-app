@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopEase — About Us</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand font-weight-bold text-primary" href="index.html">ShopEase</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMain">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="category.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+            <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item mr-2">
+              <a class="nav-link p-2" href="search.html" title="Search"><i class="fas fa-search icon-nav"></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link p-2" href="cart.html" title="Cart">
+                <i class="fas fa-shopping-cart icon-nav"></i>
+                <span class="badge badge-primary badge-cart" id="cart-count">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container py-4">
+      <div class="page-hero">
+        <h1 class="h3 font-weight-bold mb-2">About ShopEase</h1>
+        <p class="text-muted mb-0">Learn more about our mission and the people who love shopping with us.</p>
+      </div>
+
+      <!-- Mission -->
+      <div class="row align-items-center mb-5">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <img
+            src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80"
+            alt="Our team"
+            class="img-fluid rounded shadow-card"
+          />
+        </div>
+        <div class="col-md-6">
+          <h2 class="h4 font-weight-bold mb-3">Our mission</h2>
+          <p class="text-muted">
+            ShopEase was founded to make online shopping simple, transparent, and enjoyable. We curate quality products
+            across electronics, fashion, home, and sports so you can find everything you need in one trusted place.
+          </p>
+          <p class="text-muted">
+            We believe great commerce is built on fast delivery, fair pricing, and honest communication. Our team works
+            every day to improve your experience—from browsing to checkout to support after your order arrives.
+          </p>
+          <p class="text-muted mb-0">
+            Whether you are upgrading your tech, refreshing your wardrobe, or outfitting your home, ShopEase is here to
+            help you shop with confidence and ease.
+          </p>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <h2 class="section-title text-center">What customers say</h2>
+      <div id="aboutTestimonials" class="carousel slide mb-5" data-ride="carousel">
+        <ol class="carousel-indicators">
+          <li data-target="#aboutTestimonials" data-slide-to="0" class="active"></li>
+          <li data-target="#aboutTestimonials" data-slide-to="1"></li>
+          <li data-target="#aboutTestimonials" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="card shadow-card border-0 mx-auto" style="max-width: 640px">
+              <div class="card-body text-center p-4 p-md-5">
+                <img
+                  src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80"
+                  alt="Sarah"
+                  class="testimonial-avatar mb-3"
+                />
+                <div class="stars-sm mb-2">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="lead mb-2">“Fast shipping and exactly what I ordered. ShopEase is my go-to for gadgets.”</p>
+                <p class="text-muted small mb-0">— Sarah M., New York</p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="card shadow-card border-0 mx-auto" style="max-width: 640px">
+              <div class="card-body text-center p-4 p-md-5">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80"
+                  alt="James"
+                  class="testimonial-avatar mb-3"
+                />
+                <div class="stars-sm mb-2">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                </div>
+                <p class="lead mb-2">“Great prices on fashion. Returns were hassle-free when I needed a different size.”</p>
+                <p class="text-muted small mb-0">— James L., Toronto</p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="card shadow-card border-0 mx-auto" style="max-width: 640px">
+              <div class="card-body text-center p-4 p-md-5">
+                <img
+                  src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80"
+                  alt="Priya"
+                  class="testimonial-avatar mb-3"
+                />
+                <div class="stars-sm mb-2">
+                  <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <p class="lead mb-2">“Customer support answered my questions in minutes. Highly recommend!”</p>
+                <p class="text-muted small mb-0">— Priya K., London</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="carousel-control-prev" href="#aboutTestimonials" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#aboutTestimonials" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+
+      <!-- Features -->
+      <h2 class="section-title text-center">Why ShopEase</h2>
+      <div class="row text-center">
+        <div class="col-md-3 mb-4">
+          <div class="card shadow-card border-0 p-4 h-100">
+            <div class="feature-icon"><i class="fas fa-credit-card"></i></div>
+            <h5 class="font-weight-bold">Credit card support</h5>
+            <p class="text-muted small mb-0">Secure payments with major cards and trusted processors.</p>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="card shadow-card border-0 p-4 h-100">
+            <div class="feature-icon"><i class="fas fa-laptop"></i></div>
+            <h5 class="font-weight-bold">Online order</h5>
+            <p class="text-muted small mb-0">Order anytime from your phone, tablet, or desktop.</p>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="card shadow-card border-0 p-4 h-100">
+            <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+            <h5 class="font-weight-bold">Fast delivery</h5>
+            <p class="text-muted small mb-0">Reliable shipping partners to get orders to you quickly.</p>
+          </div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="card shadow-card border-0 p-4 h-100">
+            <div class="feature-icon"><i class="fas fa-gift"></i></div>
+            <h5 class="font-weight-bold">Gifts</h5>
+            <p class="text-muted small mb-0">Perfect picks for birthdays, holidays, and special occasions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <div class="row py-4">
+          <div class="col-md-4 mb-4">
+            <h5 class="text-white font-weight-bold mb-3">ShopEase</h5>
+            <p class="small text-muted">
+              Your trusted online store for quality products, fast delivery, and great prices. Shop smart with ShopEase.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h6 class="text-white font-weight-bold mb-3">Quick Links</h6>
+            <ul class="list-unstyled small">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="category.html">Categories</a></li>
+              <li><a href="cart.html">Cart</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h6 class="text-white font-weight-bold mb-3">Follow Us</h6>
+            <div class="social">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr class="border-secondary" />
+        <p class="text-center small text-muted mb-0">&copy; 2026 ShopEase. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

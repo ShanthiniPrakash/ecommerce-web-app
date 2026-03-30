@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopEase — Checkout</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand font-weight-bold text-primary" href="index.html">ShopEase</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMain">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="category.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item mr-2">
+              <a class="nav-link p-2" href="search.html" title="Search"><i class="fas fa-search icon-nav"></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link p-2" href="cart.html" title="Cart">
+                <i class="fas fa-shopping-cart icon-nav"></i>
+                <span class="badge badge-primary badge-cart" id="cart-count">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container py-4">
+      <div class="page-hero">
+        <h1 class="h3 font-weight-bold mb-2">Checkout</h1>
+        <p class="text-muted mb-0">Enter your billing details and review your order.</p>
+      </div>
+
+      <form id="checkout-form" class="row">
+        <!-- Billing -->
+        <div class="col-lg-7 mb-4">
+          <div class="card shadow-card p-4">
+            <h5 class="font-weight-bold mb-3"><i class="fas fa-user mr-2 text-primary"></i>Billing details</h5>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="co-first">First name <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="co-first" required />
+              </div>
+              <div class="form-group col-md-6">
+                <label for="co-last">Last name <span class="text-danger">*</span></label>
+                <input type="text" class="form-control" id="co-last" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="co-phone">Phone</label>
+              <input type="tel" class="form-control" id="co-phone" placeholder="+1 555 000 0000" />
+            </div>
+            <div class="form-group">
+              <label for="co-email">Email <span class="text-danger">*</span></label>
+              <input type="email" class="form-control" id="co-email" required />
+            </div>
+            <div class="form-group">
+              <label for="co-address">Street address</label>
+              <input type="text" class="form-control" id="co-address" placeholder="123 Main St" />
+            </div>
+            <div class="form-group">
+              <label for="co-address2">Apartment, suite, etc.</label>
+              <input type="text" class="form-control" id="co-address2" />
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="co-country">Country</label>
+                <select class="form-control" id="co-country">
+                  <option value="">Select country</option>
+                  <option value="US">United States</option>
+                  <option value="CA">Canada</option>
+                  <option value="GB">United Kingdom</option>
+                  <option value="AU">Australia</option>
+                  <option value="IN">India</option>
+                </select>
+              </div>
+              <div class="form-group col-md-6">
+                <label for="co-zip">ZIP / Postal code</label>
+                <input type="text" class="form-control" id="co-zip" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="co-city">City</label>
+              <input type="text" class="form-control" id="co-city" />
+            </div>
+            <div class="form-group mb-0">
+              <label for="co-notes">Order notes</label>
+              <textarea class="form-control" id="co-notes" rows="3" placeholder="Special instructions for delivery"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Order summary -->
+        <div class="col-lg-5">
+          <div class="card shadow-card p-4 checkout-summary">
+            <h5 class="font-weight-bold mb-3"><i class="fas fa-shopping-bag mr-2 text-primary"></i>Order summary</h5>
+            <ul class="list-group list-group-flush mb-3" id="checkout-items">
+              <li class="list-group-item text-center text-muted py-4">Loading cart…</li>
+            </ul>
+            <div class="d-flex justify-content-between align-items-center border-top pt-3">
+              <span class="h5 mb-0">Total</span>
+              <span class="h5 mb-0 text-primary" id="co-total">$0.00</span>
+            </div>
+            <button type="submit" class="btn btn-success btn-lg btn-block mt-4 shadow-sm" id="btn-purchase">
+              <i class="fas fa-check-circle mr-2"></i>Complete purchase
+            </button>
+            <a href="cart.html" class="btn btn-link btn-block">Back to cart</a>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <footer>
+      <div class="container">
+        <div class="row py-4">
+          <div class="col-md-4 mb-4">
+            <h5 class="text-white font-weight-bold mb-3">ShopEase</h5>
+            <p class="small text-muted">
+              Your trusted online store for quality products, fast delivery, and great prices. Shop smart with ShopEase.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h6 class="text-white font-weight-bold mb-3">Quick Links</h6>
+            <ul class="list-unstyled small">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="category.html">Categories</a></li>
+              <li><a href="cart.html">Cart</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h6 class="text-white font-weight-bold mb-3">Follow Us</h6>
+            <div class="social">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr class="border-secondary" />
+        <p class="text-center small text-muted mb-0">&copy; 2026 ShopEase. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>

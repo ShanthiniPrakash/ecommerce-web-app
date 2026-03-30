@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopEase — Products</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+      <div class="container">
+        <a class="navbar-brand font-weight-bold text-primary" href="index.html">ShopEase</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#navbarMain"
+          aria-controls="navbarMain"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="category.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item mr-2">
+              <a class="nav-link p-2" href="search.html" title="Search"><i class="fas fa-search icon-nav"></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link p-2" href="cart.html" title="Cart">
+                <i class="fas fa-shopping-cart icon-nav"></i>
+                <span class="badge badge-primary badge-cart" id="cart-count">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <div class="container py-4">
+      <div class="page-hero">
+        <h1 class="h3 font-weight-bold mb-2">All Products</h1>
+        <p class="text-muted mb-0">Browse our catalog. Use filters and sorting to find what you need.</p>
+      </div>
+
+      <div class="row">
+        <!-- Filters -->
+        <div class="col-lg-3 mb-4">
+          <div class="card shadow-card p-3">
+            <h5 class="font-weight-bold mb-3"><i class="fas fa-filter mr-2 text-primary"></i>Filters</h5>
+            <div class="form-group">
+              <label for="filter-category">Category</label>
+              <select class="form-control" id="filter-category">
+                <option value="">All categories</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="filter-price-min">Min price ($)</label>
+              <input type="number" class="form-control" id="filter-price-min" min="0" step="0.01" placeholder="0" />
+            </div>
+            <div class="form-group">
+              <label for="filter-price-max">Max price ($)</label>
+              <input type="number" class="form-control" id="filter-price-max" min="0" step="0.01" placeholder="9999" />
+            </div>
+            <button type="button" class="btn btn-outline-secondary btn-block" id="btn-clear-filters">
+              <i class="fas fa-times mr-1"></i>Clear filters
+            </button>
+          </div>
+        </div>
+
+        <!-- Grid + sort -->
+        <div class="col-lg-9">
+          <div class="d-flex flex-column flex-md-row justify-content-md-between align-items-md-center mb-3">
+            <h2 class="h5 font-weight-bold mb-2 mb-md-0">Product grid</h2>
+            <div class="form-inline">
+              <label for="sort-select" class="mr-2 text-muted small">Sort by</label>
+              <select class="form-control form-control-sm" id="sort-select">
+                <option value="">Newest</option>
+                <option value="price_asc">Price: Low to High</option>
+                <option value="price_desc">Price: High to Low</option>
+                <option value="name_asc">Name: A–Z</option>
+                <option value="name_desc">Name: Z–A</option>
+              </select>
+            </div>
+          </div>
+          <div class="row" id="products-grid">
+            <div class="col-12 text-center py-5">
+              <div class="spinner-border text-primary" role="status"><span class="sr-only">Loading...</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="row py-4">
+          <div class="col-md-4 mb-4">
+            <h5 class="text-white font-weight-bold mb-3">ShopEase</h5>
+            <p class="small text-muted">
+              Your trusted online store for quality products, fast delivery, and great prices. Shop smart with ShopEase.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h6 class="text-white font-weight-bold mb-3">Quick Links</h6>
+            <ul class="list-unstyled small">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="category.html">Categories</a></li>
+              <li><a href="cart.html">Cart</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h6 class="text-white font-weight-bold mb-3">Follow Us</h6>
+            <div class="social">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+        <hr class="border-secondary" />
+        <p class="text-center small text-muted mb-0">&copy; 2026 ShopEase. All rights reserved.</p>
+      </div>
+      
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+  </body>
+</html>
